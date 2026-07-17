@@ -1,0 +1,31 @@
+# Local settings / user config
+settings.json
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Generated sample data (optional - uncomment if you don't want them in repo)
+# sample_docs/
+# sample_langpolicy/
