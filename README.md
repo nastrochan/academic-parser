@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Academic Book Catalog
 
 A desktop application that organises a folder of **PDF / EPUB** documents into a
@@ -84,3 +85,6 @@ one document can never create a folder:
   component word fully subsumed by a retained phrase is pruned away.
 - The result is a small set of balanced, on-topic folders. Documents with no
   shared term are left uncategorized rather than spawning noise folders.
+=======
+# academic-parser
+>>>>>>> 56cd1cdbabe14e7ac675519266f6da3a75770e17
